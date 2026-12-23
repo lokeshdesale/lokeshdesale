@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner.svg" alt="Lokesh Desale's DevOps career pipeline" width="100%"></p>
+<p align="center"><img src="./banner-v2.svg" alt="Lokesh Desale's DevOps skills as shipping containers" width="100%"></p>
 
 ### `kubectl describe engineer lokesh`
 
